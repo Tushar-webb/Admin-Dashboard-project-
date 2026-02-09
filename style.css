@@ -1,0 +1,298 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#edgeContainer {
+    display: grid;
+    grid-template: 1fr 3.5fr/1fr 4fr;
+    height: 100vh;
+
+    #sidebarContainer {
+        background-color: rgb(152, 200, 255);
+        grid-row: 1 / 3;
+        padding: 20px;
+        font-size: 20px;
+        font-family: sans-serif;
+        font-weight: bolder;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+
+        #dashboardSection {
+            display: flex;
+            align-items: end;
+            font-size: 35px;
+            gap: 10px;
+
+            img {
+                height: 48px;
+                width: 48px;
+            }
+        }
+
+        #sidebarSecondSection {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+
+            .insideSidebarSecondSection {
+                display: flex;
+                align-items: end;
+                gap: 10px;
+
+                img {
+                    height: 25px;
+                    width: 25px;
+                }
+            }
+        }
+
+        #sidebarThirdSection {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+
+            .insideSidebarThirdSection {
+                display: flex;
+                align-items: end;
+                gap: 10px;
+
+                img {
+                    height: 25px;
+                    width: 25px;
+                }
+            }
+        }
+
+    }
+
+
+
+    #headerContainer {
+        padding: 10px 30px 10px 30px;
+        font-size: 20px;
+        font-family: sans-serif;
+        font-weight: bolder;
+
+        #headerFirstSection {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            margin-bottom: 10px;
+
+            >img {
+                height: 25px;
+                width: 25px;
+            }
+
+            input {
+                border-radius: 10px;
+                background-color: rgb(197, 203, 209);
+                width: 500px;
+                height: 22px;
+                border: none;
+                margin-right: auto;
+            }
+
+            #profileCircle {
+                border: 1px solid black;
+                display: inline-block;
+                border-radius: 100%;
+                background-color: aquamarine;
+
+                img {
+                    height: 33px;
+                    width: 35px;
+                }
+            }
+        }
+
+        #headerSecondSection {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+
+            #profileCircle {
+                border: 1px solid black;
+                display: inline-block;
+                border-radius: 100%;
+                background-color: aquamarine;
+
+                img {
+                    height: 43px;
+                    width: 45px;
+                }
+            }
+
+            #hasToDoContainer {
+                margin-right: auto;
+
+                #firstPart {
+                    font-size: 14px;
+                }
+
+                #secondPart {
+                    font-size: 25px;
+                }
+            }
+
+            button {
+                font-size: 15px;
+                font-weight: bold;
+                padding: 5px;
+                width: 80px;
+                border-radius: 10px;
+                background-color: rgb(152, 200, 255);
+            }
+        }
+    }
+
+
+
+    #mainContainer {
+        background-color: rgb(197, 203, 209);
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+        padding: 20px;
+        gap: 20px;
+        font-family: sans-serif;
+        box-shadow: inset 0 2px 4px black;
+
+
+        #firstGridItem {
+            display: grid;
+            grid-template: 1fr 1fr 1fr / 1fr 1fr;
+            gap: 20px;
+
+            img {
+                height: 20px;
+                width: 20px;
+            }
+
+            .projectBox {
+                background-color: white;
+                border-radius: 10px;
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+                box-shadow: 2px 2px 3px black, inset 10px 0px 0px rgb(255, 136, 0);
+
+                #title {
+                    font-weight: bold;
+                    font-size: 18px;
+                }
+
+                #about {
+                    font-size: 13px;
+                }
+
+                .images {
+                    align-self: flex-end;
+                    margin-top: auto;
+                    display: flex;
+                    gap: 20px;
+                }
+            }
+        }
+
+        #secondGridItem {
+            display: grid;
+            grid-template-rows: 30px 1fr 30px 1fr;
+
+            #announcements {
+                font-weight: bold;
+                font-size: 18px;
+            }
+
+            #announcementsBox {
+                background-color: white;
+                border-radius: 10px;
+                margin-bottom: 40px;
+                box-shadow: 2px 2px 3px black;
+
+                #firstTitle,
+                #secondTitle {
+                    margin: 20px 20px 0px 20px;
+                    font-size: 15px;
+                    font-weight: bold;
+                }
+
+                #firstAbout {
+                    margin: 0px 20px 0px 20px;
+                    font-size: 13px;
+                    border-bottom: 2px solid black;
+                }
+
+                #secondAbout {
+                    margin: 0px 20px 20px 20px;
+                    font-size: 13px;
+                }
+            }
+
+            #trending {
+                font-weight: bold;
+                font-size: 18px;
+            }
+
+            #trendingBox {
+                background-color: white;
+                border-radius: 10px;
+                padding: 10px;
+                display: flex;
+                flex-direction: column;
+                gap: 10px; 
+                box-shadow: 2px 2px 3px black;
+
+                img {
+                    height: 33px;
+                    width: 35px;
+                }
+
+                .members{
+                    display: flex;
+                    gap: 10px;
+
+                    #profileCircle1 {
+                        border: 1px solid black;
+                        display: inline-block;
+                        border-radius: 100%;
+                        background-color: rgb(172, 255, 186);
+                    }
+
+                    #profileCircle2 {
+                        border: 1px solid black;
+                        display: inline-block;
+                        border-radius: 100%;
+                        background-color: aquamarine;
+                    }
+
+                    #profileCircle3 {
+                        border: 1px solid black;
+                        display: inline-block;
+                        border-radius: 100%;
+                        background-color: rgb(189, 255, 194);
+                    }
+
+                    #profileCircle4 {
+                        border: 1px solid black;
+                        display: inline-block;
+                        border-radius: 100%;
+                        background-color: rgb(255, 235, 147);
+                    }
+                    
+                    .hasToDoContainer{
+                        .firstPart{
+                            font-weight: bold;
+                            font-size: 13px;
+                        }
+                        .secondPart{
+                            font-size: 15px;   
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
